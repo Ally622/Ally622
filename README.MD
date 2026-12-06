@@ -161,6 +161,7 @@ I'm passionate about continuous learning, problem-solving, innovation and discov
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=figma,ps,ai,canva&theme=dark" alt="Creative and design tools"/>
+<img src="https://img.shields.io/badge/Balsamiq-151D32?style=for-the-badge&logo=balsamiq&logoColor=FF83B8" alt="Balsamiq"/>
 
 </div>
 
@@ -203,55 +204,6 @@ I enjoy developing practical applications that solve problems, explore new ideas
 | [Maize Diseases System](https://github.com/Ally622/Maize_diseases-System)     | Maize disease diagnosis system           | Python, Streamlit, MariaDB              |
 
 *Always building, experimenting and learning something new.*
-
----
-
-## 🎓 05 | EDUCATION & CERTIFICATIONS
-
-### Education
-
-[**Dedan Kimathi University of Technology (DeKUT)**](https://www.linkedin.com/school/3285579/)
-
-Bachelor of Science in Computer Science
-
-July 2024 – September 2028
-
-**Kapsabet Girls' High School**
-
-January 2020 – November 2023
-
-Grade: A-
-
-Activities and Societies: Badminton, Wildlife Club
-
-### Certifications & Innovation Experiences
-
-**I2B Innovation Weekend V**
-
-Dedan Kimathi University of Technology | Issued July 2026
-
-Participated in the I2B Innovation Weekend V, held on 10th–11th July 2026 at Dedan Kimathi University of Technology. This intensive overnight innovation bootcamp focused on design thinking, ideation, prototype development, mentorship and startup pitching. It strengthened my teamwork, problem-solving, leadership and entrepreneurial skills while providing practical experience in developing innovative solutions to real-world challenges.
-
-**BuildWise Innovation Sprint**
-
-Dedan Kimathi University of Technology | Issued June 2026
-
-Participated in the BuildWise Innovation Challenge at Dedan Kimathi University of Technology, collaborating with a team to identify real-world problems, develop innovative technology-based solutions and present prototypes. The experience involved research, design thinking, problem-solving, teamwork and entrepreneurship.
-
-**AI Essentials for Professionals**
-
-Moringa School | Issued June 2026
-
-Successfully completed the AI Essentials for Professionals course, gaining foundational knowledge in Artificial Intelligence, Generative AI, prompt engineering and AI-powered productivity tools.
-
-**AI Safari – Four-Week Training Programme**
-
-- Agentic Frameworks
-- AI Automation
-- Prompt Engineering
-- AI Ethics & Governance
-
-I believe continuous learning, innovation and collaboration are important parts of becoming a better developer.
 
 ---
 
