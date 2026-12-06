@@ -243,7 +243,7 @@ My goal is to become a well-rounded software developer capable of taking ideas f
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ally622&bg_color=0B1020&color=FF83B8&line=FF4F9A&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ally622&bg_color=0B1020&color=FF83B8&line=FF4F9A&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 </div>
 
